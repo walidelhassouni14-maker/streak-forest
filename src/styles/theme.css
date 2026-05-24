@@ -1,0 +1,21 @@
+:root {
+  --bg:            #080c08;
+  --card:          #0f150f;
+  --card-border:   #1a271a;
+  --card-hover:    #141e14;
+  --primary:       #16a34a;
+  --primary-dim:   rgba(22,163,74,0.12);
+  --success:       #22c55e;
+  --warning:       #d97706;
+  --danger:        #dc2626;
+  --milestone:     #7c3aed;
+  --text-primary:  #f1f5f1;
+  --text-secondary:#6b7f6b;
+  --text-muted:    #374737;
+
+  --card-shadow:   0 1px 0 0 rgba(255,255,255,0.03), 0 8px 32px rgba(0,0,0,0.6);
+  --card-radius:   12px;
+
+  --font-body:    'Inter', sans-serif;
+  --font-mono:    'JetBrains Mono', monospace;
+}
